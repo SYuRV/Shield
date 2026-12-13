@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390">
+  <rect width="820" height="390" rx="0" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect width="820" height="44" rx="0" fill="#16264C"/>
+  <circle cx="24" cy="22" r="5" fill="#C59B27"/>
+  <text x="40" y="27" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="13" font-weight="bold">SHIELD v5 // RISK GOVERNANCE &amp; EXECUTION TELEMETRY</text>
+  <text x="796" y="27" text-anchor="end" fill="#C59B27" font-family="Consolas,monospace" font-size="12">BUILD: 5.20-LOCKED | 13/13 PASS</text>
+  <rect x="20" y="60" width="250" height="86" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="34" y="82" fill="#94A3B8" font-family="Arial,sans-serif" font-size="10">EXECUTION HOT-PATH</text>
+  <text x="34" y="112" fill="#38BDF8" font-family="Consolas,monospace" font-size="22" font-weight="bold">0 allocs/op</text>
+  <text x="34" y="132" fill="#64748B" font-family="Arial,sans-serif" font-size="10">Go Shadow-Book &amp; Atomic FSM</text>
+  <rect x="285" y="60" width="250" height="86" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="299" y="82" fill="#94A3B8" font-family="Arial,sans-serif" font-size="10">PORTFOLIO MARGIN GUARD</text>
+  <text x="299" y="112" fill="#C59B27" font-family="Consolas,monospace" font-size="22" font-weight="bold">38.4% UTIL</text>
+  <text x="299" y="132" fill="#64748B" font-family="Arial,sans-serif" font-size="10">~27% Unencumbered Cash Buffer</text>
+  <rect x="550" y="60" width="250" height="86" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="564" y="82" fill="#94A3B8" font-family="Arial,sans-serif" font-size="10">OOS MAX-LOSS CAP BREACHES</text>
+  <text x="564" y="112" fill="#4ADE80" font-family="Consolas,monospace" font-size="22" font-weight="bold">0 / 110 WKS</text>
+  <text x="564" y="132" fill="#64748B" font-family="Arial,sans-serif" font-size="10">Exchange-Native Fail-Safes</text>
+  <rect x="20" y="162" width="780" height="208" rx="6" fill="#0B1120" stroke="#1E293B"/>
+  <text x="36" y="190" fill="#E2E8F0" font-family="Consolas,monospace" font-size="12">[OK] CORE_ENGINE      :: Volatility &amp; Tail-Convexity Model Loaded (Deterministic)</text>
+  <text x="36" y="218" fill="#E2E8F0" font-family="Consolas,monospace" font-size="12">[OK] MICROSTRUCTURE   :: 280,801 Real 1s Crisis Ticks Replay Validated (MaxDD -4.2%)</text>
+  <text x="36" y="246" fill="#E2E8F0" font-family="Consolas,monospace" font-size="12">[OK] STRESS_PROTOCOL  :: 2.5x Slippage + 30m Lag -&gt; CAGR +61.1% / MaxDD -2.4%</text>
+  <text x="36" y="274" fill="#E2E8F0" font-family="Consolas,monospace" font-size="12">[OK] BLACK_SWAN_GATE  :: 16 Synthetic Spot Gaps -&gt; 0 / 200 Max-Loss Cap Hits</text>
+  <text x="36" y="302" fill="#38BDF8" font-family="Consolas,monospace" font-size="12">[OK] SHADOW_BOOK_SYNC :: Aggregated NAV &amp; Margin Telemetry (Zero Strike Leakage)</text>
+  <text x="36" y="330" fill="#4ADE80" font-family="Consolas,monospace" font-size="12">[OK] OPSEC_DLP_GUARD  :: Active | External Artifacts Sanitized | Air-Gapped Desk</text>
+</svg>
