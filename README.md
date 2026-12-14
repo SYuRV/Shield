@@ -30,7 +30,7 @@
 **SHIELD v5** is a systematic, delta-neutral option execution and risk-governance framework engineered for liquid crypto derivatives under **Unified Portfolio Margin (PM)**. Unlike continuous short-volatility strategies exposed to severe adverse selection during market dislocations, SHIELD v5 harvests structural volatility term-structure premiums across **weekly option cycles** while maintaining **asymmetric tail convexity** (`-0.17` to `-0.29` correlation to spot).
 
 * **Built for Institutional Liquidity ($2.0M–$10.0M+ Capacity):** Execution architecture and sizing rules are calibrated for institutional **RFQ / Block liquidity pools** and cross-margined clearing rails rather than thin retail orderbooks.
-* **Zero Expiration Pin-Risk:** Deterministic pre-settlement unwind protocols eliminate Friday clearing pin-risk.
+* **Zero Expiration Pin-Risk:** Deterministic pre-settlement unwind protocols eliminate pin-risk.
 * **Adaptive Regime Calibration:** Parameterized to match the desk's exact risk-return objective—from higher carry capture in range-bound weeks to amplified crisis convexity during systemic drawdowns.
 
 ---
@@ -118,7 +118,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 **SHIELD v5** — систематический дельта-нейтральный опционный фреймворк для ликвидных крипто-деривативов в режиме **Unified Portfolio Margin (PM)**. В отличие от классической продажи волатильности, уязвимой к резким сменам рыночных фаз, SHIELD v5 монетизирует структурные неэффективности кривой волатильности в **недельных опционных циклах**, сохраняя **положительную асимметричную выпуклость (tail convexity)** и отрицательную корреляцию со спотом (`-0.17 .. -0.29`).
 
 * **Институциональная ёмкость ($2.0M–$10.0M+):** Архитектура исполнения и сайзинг спроектированы под работу с **институциональными RFQ / Block-пулами ликвидности** и единым кросс-маржинальным клирингом, а не под розничные стаканы малого объёма.
-* **Нулевой Pin-Risk на экспирации:** Жёсткий протокол закрытия и разгрузки позиций до пятничного клиринга полностью исключает риск застревания на расчёте.
+* **Нулевой Pin-Risk на экспирации:** Жёсткий протокол закрытия и разгрузки позиций полностью исключает pin-risk.
 * **Адаптивная настройка под задачи фонда:** Система гибко параметризуется под целевой профиль риска и доходности деска — от более активного сбора премии в спокойных недельных циклах до усиленной защиты от системных рыночных шоков.
 
 ---
