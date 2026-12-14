@@ -35,6 +35,14 @@
 
 ---
 
+
+
+### Collaboration Thesis & Evolution (v4.99 -> v5)
+
+- **Core Value Proposition:** I bring validated alpha, derivative risk architecture, and an active R&D roadmap; the desk provides execution pipes, OMS, and compliance wrappers so I can focus 100% on research and scaling.
+- **Regime-Selective Architecture:** Early prototypes (`v4.99`) explored high-frequency gamma scalping, which proved suboptimal on real crypto microstructure due to wide spreads and adverse selection. **SHIELD v5** shifts to regime-selective weekly cycles, enforcing strict capital preservation filters during low-edge markets while deploying asymmetric convexity with proactive margin-buffer governance during volatility expansions.
+- **Engagement Readiness:** Pre-live validated framework (prior legacy live archives unavailable), ready for immediate desk shadow-trading or order-intent routing.
+
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
 *Pure Out-of-Sample trajectory across **110 active weekly cycles** (151 calendar weeks total; ~27% held in unencumbered cash reserves during toxic volatility regimes for Profiles #1 and #2). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
@@ -114,6 +122,14 @@ To protect intellectual property while giving the desk 100% operational safety, 
 * **Адаптивная настройка под задачи фонда:** Система гибко параметризуется под целевой профиль риска и доходности деска — от более активного сбора премии в спокойных недельных циклах до усиленной защиты от системных рыночных шоков.
 
 ---
+
+
+
+### Фокус сотрудничества и эволюция (v4.99 -> v5)
+
+- **Коммерческий тезис:** Я приношу валидированную альфу, риск-архитектуру деривативов и дальнейший R&D-план; фонд или проп-деск предоставляет торговую инфраструктуру, OMS и риск-обвязку, позволяя мне полностью сфокусироваться на исследованиях и масштабировании стратегии.
+- **Селективная архитектура вместо HFT:** Ранние прототипы (`v4.99`) тестировали высокочастотный скальпинг гаммы, оказавшийся неэффективным на реальной микроструктуре из-за широких спредов и неблагоприятного отбора. **SHIELD v5** переходит к режимной селективности в недельных циклах: отсекает фазы с низким матожиданием и развёртывает структуры с асимметричной выпуклостью и упреждающим контролем маржинального буфера при скачках волатильности.
+- **Готовность к запуску:** Индустриально валидированный фреймворк (старые live-архивы недоступны), полностью готов к немедленному shadow-trading или трансляции торговых интентов в контуре деска.
 
 ## 2. Верифицированные показатели (Blind OOS: Янв 2024 – Ноя 2026)
 
