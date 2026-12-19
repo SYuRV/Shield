@@ -14,7 +14,7 @@
 
 **Senior Quantitative Researcher & Derivative Risk Architect** · **Weekly Option Cycles · Unified Portfolio Margin · Institutional RFQ Liquidity ($1.0M+ / $2.5M+ / $5.0M+ Profiles)**
 
-> **Blind OOS (110 Active Weekly Cycles, 2024–2026):** **+67.5% CAGR** | **-1.7% MaxDD** | **Sharpe 2.05 (W) / 2.44 (5Y DDQ)** | **0 / 110 Max-Loss Cap Breaches**  
+> **Blind OOS (110 Active Weekly Cycles, 2024–2026):** **+67.5% CAGR** | **-1.7% MaxDD (Weekly NAV) / -4.2% (Aug '24 1s-Tick Intraday)** | **Sharpe 2.05 (W) / 2.44 (5Y DDQ)** | **0 / 110 Max-Loss Cap Breaches**  
 > **Architecture:** Pure Quant R&amp;D &amp; Desk-Native OMS/EMS Integration (`5Y Institutional DDQ Available Under NDA`).
 
 <p align="center">
@@ -45,7 +45,7 @@
 
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
-*Pure Out-of-Sample trajectory across **110 active weekly cycles** (151 calendar weeks total; ~73% Active #1, ~47% Active #2, ~99% Active (109/110) #3; unencumbered cash reserves held during low-edge regimes). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
+*Pure Out-of-Sample trajectory across **110 tradeable cycles / 151w (Calendar Filter); 151 calendar weeks total; ~73% Active #1, ~47% Active #2, ~99% Active (109/110) #3; unencumbered cash reserves held during low-edge regimes). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
 
 ![SHIELD v5 Blind OOS Performance](evidence/03_performance_table_en.svg)
 
@@ -62,7 +62,7 @@
 * **Intraday / Stress CVaR(2%) & Tail Ratio:** CVaR(2%) **-6.10%** (#1), **-5.35%** (#2), **-6.12%** (#3) | Tail Ratio **11.47** (#1), **9.34** (#2), **12.17** (#3).
 * **Execution Degradation Stress:** Under **2.5x slippage + 30-minute execution lag**, Flagship #1 retains **+61.1% CAGR / -2.4% MaxDD** (OOS) and **Sharpe 2.33 / -5.2% MaxDD / 0/185 breaches** (185w pool).
 * **Black Swan Gap Resilience (200 Weeks):** Survived **16 instantaneous spot gaps of ±26% to ±40%** with **-0.2% to -1.9% MaxDD** and **0 / 200 Max-Loss Cap Hits**.
-* **Crisis Microstructure Calibration:** Benchmarked against **280,801 real 1-second ticks** from the August 5–8, 2024 liquidation cascade (MaxDD **-4.2%**).
+* **Crisis Microstructure Calibration:** Benchmarked against **280,801 real 1-second ticks** from the August 5–8, 2024 liquidation cascade: peak intra-week MtM drawdown reached **-4.2%** on IV expansion, while two-tier margin governance held the structure without forced liquidations until weekly settlement.
 
 ---
 
@@ -70,7 +70,7 @@
 
 To protect intellectual property while giving the desk 100% operational safety, **SHIELD v5** integrates seamlessly with desk engineering teams while isolating core IP:
 
-1. **Desk-Native OMS/EMS Integration:** Volatility regime diagnostics, surface calibration, and weekly sizing specifications are deployed directly inside the desk's existing OMS/EMS stack by internal engineers—featuring two-tier margin &amp; state governance, zero pin-risk, and **Exchange-Native Fail-Safes** (server-side OCO brackets).
+1. **Desk-Native OMS/EMS Integration:** Volatility regime diagnostics, surface calibration, and weekly sizing specifications are deployed directly inside the desk's existing OMS/EMS stack by internal engineers—featuring two-tier margin &amp; state governance (Stage 1: dynamic order amend on caution trigger; Stage 2: proactive shadow-delta neutralization + far-OTM tail-wing PM margin relief), adaptive basis routing across perpetual &amp; dated futures, zero pin-risk, and **Exchange-Native Fail-Safes** (server-side OCO protective brackets on the delta-hedge leg).
 2. **IP Protection &amp; Due Diligence (Under NDA):** Core alpha IP remains protected under NDA; full 5-Year DDQ (5-factor attribution, proactive delta-neutralization &amp; 3w max-loss audit), mathematical specification, and tick logs are provided upon term-sheet execution.
 3. **Role &amp; R&amp;D Roadmap:** In-House Quant Researcher / Alpha Pod Lead (Retainer + PnL Split) focused on core alpha R&amp;D and scaling across BTC, ETH, SOL, and cross-venue surfaces.
 
@@ -99,7 +99,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 **Senior Quantitative Researcher & Derivative Risk Architect** · **Недельные опционные циклы · Unified Portfolio Margin · Институциональная RFQ-ликвидность ($1.0M+ / $2.5M+ / $5.0M+)**
 
-> **Слепой OOS (110 активных недельных циклов, 2024–2026):** **+67.5% CAGR** | **-1.7% MaxDD** | **Sharpe 2.05 (Нед) / 2.44 (5Y DDQ)** | **0 / 110 Max-Loss Cap Breaches**  
+> **Слепой OOS (110 активных недельных циклов, 2024–2026):** **+67.5% CAGR** | **-1.7% MaxDD (Weekly NAV) / -4.2% (Aug '24 1s-Tick Intraday)** | **Sharpe 2.05 (Нед) / 2.44 (5Y DDQ)** | **0 / 110 Max-Loss Cap Breaches**  
 > **Архитектура:** Pure Quant R&amp;D и нативная интеграция в OMS/EMS деска (`5Y Institutional DDQ доступен по NDA`).
 
 <p align="center">
@@ -147,7 +147,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 * **Внутридневной / стресс-CVaR(2%) и Tail Ratio:** CVaR(2%) **-6.10%** (#1), **-5.35%** (#2), **-6.12%** (#3) | Tail Ratio **11.47** (#1), **9.34** (#2), **12.17** (#3).
 * **Тест на деградацию исполнения:** При **2.5x проскальзывании + 30-минутном лаге исполнения** Флагманский #1 сохраняет **+61.1% CAGR / -2.4% MaxDD** (OOS) и **Sharpe 2.33 / -5.2% MaxDD / 0/185 breaches** (185-недельный пул).
 * **Стресс-тест Black Swan (200 недель):** Система выдержала **16 мгновенных ценовых гэпов спота на ±26%..40%** с просадкой **-0.2% .. -1.9% MaxDD** и **0 / 200 Max-Loss Cap Hits**.
-* **Калибровка на кризисной тиковой микроструктуре:** Проверка на **280,801 реальном 1-секундном тике** каскада ликвидаций 5–8 августа 2024 года (MaxDD **-4.2%**).
+* **Калибровка на кризисной тиковой микроструктуре:** Проверка на **280,801 реальном 1-секундном тике** каскада ликвидаций 5–8 августа 2024 года: пиковая внутринедельная MtM-просадка составила **-4.2%**, при этом двухуровневый контроль маржи удержал конструкцию без ликвидаций до экспирации.
 
 ---
 
@@ -155,7 +155,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 Архитектура **SHIELD v5** спроектирована для бесшовного внедрения силами инженеров деска при полной защите IP:
 
-1. **Нативная интеграция в OMS/EMS деска:** Спецификации диагностики режимов, калибровки поверхности и сайзинга недельного цикла развёртываются в контуре OMS/EMS деска его инженерами — с двухуровневым контролем маржи, нулевым pin-risk и биржевыми OCO fail-safes.
+1. **Нативная интеграция в OMS/EMS деска:** Спецификации диагностики режимов, калибровки поверхности и сайзинга недельного цикла развёртываются в контуре OMS/EMS деска его инженерами — с двухуровневым контролем маржи (Ступень 1: корректировка ордеров на пороге настороженности; Ступень 2: упреждающая нейтрализация дельты + разгрузка PM через дальние OTM-края), адаптивным роутингом базиса между перпетуалами и срочными фьючерсами, нулевым pin-risk и биржевыми OCO-брекетами на ноге хеджа.
 2. **Защита IP и Due Diligence (по NDA):** Ядро альфы защищено NDA; полный 5-летний DDQ (5-факторная атрибуция, аудит упреждающей дельта-нейтрализации и 3w max-loss), мат. спецификация и тиковые логи передаются после подписания term-sheet.
 3. **Формат работы и R&amp;D-план:** In-House Quant Researcher / Alpha Pod Lead (ретейнер + доля от PnL) с фокусом на R&amp;D ядра и масштабировании на BTC, ETH, SOL и кросс-биржевые поверхности.
 
