@@ -27,7 +27,7 @@
 
 ## 1. Institutional Thesis & Execution Scale
 
-**SHIELD v5** is a systematic, delta-neutral option execution and risk-governance framework engineered for liquid crypto derivatives under **Unified Portfolio Margin (PM)**. Unlike continuous short-volatility strategies exposed to severe adverse selection during market dislocations, SHIELD v5 harvests structural volatility term-structure premiums across **weekly option cycles** while maintaining **asymmetric tail convexity** (`-0.17` to `-0.29` correlation to spot).
+**SHIELD v5** is a systematic, delta-neutral option execution and risk-governance framework engineered for liquid crypto derivatives under **Unified Portfolio Margin (PM)**. Unlike continuous short-volatility strategies exposed to severe adverse selection during market dislocations, SHIELD v5 harvests structural volatility term-structure premiums across **weekly option cycles** while maintaining **asymmetric tail convexity** (`-0.17` to `-0.29` correlation to spot). Acting as a self-funding crisis-alpha overlay for MM books across liquid weekly cycles, SHIELD v5 collects steady carry in calm regimes while capturing asymmetric convex payouts during intra-week liquidity cascades (+27% to +35% avg in Black Swan weeks).
 
 * **Built for Institutional Liquidity ($1.0M+ Flagship / $2.5M+ Conservative / $5.0M+ Core):** Execution architecture and sizing rules are calibrated for institutional **RFQ / Block liquidity pools** and cross-margined clearing rails rather than thin retail orderbooks.
 * **Zero Expiration Pin-Risk:** Deterministic pre-settlement unwind protocols eliminate pin-risk.
@@ -41,7 +41,7 @@
 
 - **Core Value Proposition:** I bring validated alpha, derivative risk architecture, and an active R&D roadmap; the desk provides execution pipes, OMS, and compliance wrappers so I can focus 100% on research and scaling.
 - **Regime-Selective Architecture:** Early prototypes (`v4.99`) explored high-frequency gamma scalping, which proved suboptimal on real crypto microstructure due to wide spreads and adverse selection. **SHIELD v5** shifts to regime-selective weekly cycles, enforcing strict capital preservation filters during low-edge markets while deploying asymmetric convexity with proactive margin-buffer governance during volatility expansions.
-- **Engagement Readiness:** Pre-live validated framework (prior legacy live archives unavailable), ready for immediate desk shadow-trading or order-intent routing.
+- **Engagement Readiness:** Pre-live validated framework (prior legacy live archives unavailable), ready for immediate desk integration, live architecture review, or isolated sub-account deployment.
 
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
@@ -79,9 +79,9 @@ To protect intellectual property while giving the desk 100% operational safety, 
 ## 5. About the Architect & Contact
 
 * **Domain Expertise:** **7+ years** researching and structuring multi-leg option strategies (US index options `SPY/VIX`, `T+0` risk profiles, arbitrage-free `SVI/SSVI` volatility surfaces, second-order Greeks) and **18+ years** in financial market risk analysis and microstructure, with continuous R&D focus on crypto Portfolio Margin derivatives.
-* **Engineering Workflow:** Research-first Quantitative Architect leveraging AI-accelerated tooling to deliver clean, deterministic mathematical specifications and calibration logic ready to interface with institutional desk engineers.
-* **Timezone & Communication:** Operating in **UTC+10** (natural coverage of Asian liquidity hours and daily option settlement windows without night-shift fatigue). Async-first technical DD, available for live architecture review with CIO / Quant Leads &middot; Direct DD Inquiry: @SYurKyr.
-* **Direct Contact (Founders, CIOs & Quant Recruiters):** <a href="https://t.me/SYurKyr"><img src="evidence/tg_cta_badge.svg" alt="Quant Architect | @SYurKyr" height="32" align="absmiddle"></a>
+* **Engineering Workflow:** Research-first Quantitative Architect enforcing a deterministic pipeline from statistical hypothesis validation to clean mathematical specifications and calibration logic ready for institutional desk integration.
+* **Timezone & Communication:** Operating in **UTC+10** (natural coverage of Asian liquidity hours and daily option settlement windows without night-shift fatigue). Async-first technical DD, available for live architecture review with CIO / Quant Leads.
+* **Direct DD Inquiry (Founders, CIOs & Quant Leads):** <a href="https://t.me/SYurKyr"><img src="evidence/tg_cta_badge.svg" alt="Quant Architect | @SYurKyr" height="32" align="absmiddle"></a>
 
 <div align="center">
 
@@ -112,7 +112,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 ## 1. Инвестиционная логика и масштаб исполнения
 
-**SHIELD v5** — систематический дельта-нейтральный опционный фреймворк для ликвидных крипто-деривативов в режиме **Unified Portfolio Margin (PM)**. В отличие от классической продажи волатильности, уязвимой к резким сменам рыночных фаз, SHIELD v5 монетизирует структурные неэффективности кривой волатильности в **недельных опционных циклах**, сохраняя **положительную асимметричную выпуклость (tail convexity)** и отрицательную корреляцию со спотом (`-0.17 .. -0.29`).
+**SHIELD v5** — систематический дельта-нейтральный опционный фреймворк для ликвидных крипто-деривативов в режиме **Unified Portfolio Margin (PM)**. В отличие от классической продажи волатильности, уязвимой к резким сменам рыночных фаз, SHIELD v5 монетизирует структурные неэффективности кривой волатильности в **недельных опционных циклах**, сохраняя **положительную асимметричную выпуклость (tail convexity)** и отрицательную корреляцию со спотом (`-0.17 .. -0.29`). Выступая как самоокупаемый кризисный оверлей для MM-портфелей в ликвидных недельных циклах, SHIELD v5 собирает спокойный carry в штатном режиме и приносит асимметричный выпуклый доход на внутринедельных каскадах ликвидаций (+27%..+35% в среднем в шоковые недели).
 
 * **Институциональная ёмкость ($1.0M+ Flagship / $2.5M+ Conservative / $5.0M+ Core):** Архитектура исполнения и сайзинг спроектированы под работу с **институциональными RFQ / Block-пулами ликвидности** и единым кросс-маржинальным клирингом, а не под розничные стаканы малого объёма.
 * **Нулевой Pin-Risk на экспирации:** Жёсткий протокол закрытия и разгрузки позиций полностью исключает pin-risk.
@@ -126,7 +126,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 - **Коммерческий тезис:** Я приношу валидированную альфу, риск-архитектуру деривативов и дальнейший R&D-план; фонд или проп-деск предоставляет торговую инфраструктуру, OMS и риск-обвязку, позволяя мне полностью сфокусироваться на исследованиях и масштабировании стратегии.
 - **Селективная архитектура вместо HFT:** Ранние прототипы (`v4.99`) тестировали высокочастотный скальпинг гаммы, оказавшийся неэффективным на реальной микроструктуре из-за широких спредов и неблагоприятного отбора. **SHIELD v5** переходит к режимной селективности в недельных циклах: отсекает фазы с низким матожиданием и развёртывает структуры с асимметричной выпуклостью и упреждающим контролем маржинального буфера при скачках волатильности.
-- **Готовность к запуску:** Индустриально валидированный фреймворк (старые live-архивы недоступны), полностью готов к немедленному shadow-trading или трансляции торговых интентов в контуре деска.
+- **Готовность к запуску:** Индустриально валидированный фреймворк (старые live-архивы недоступны), полностью готов к немедленной интеграции в контур деска, живому архитектурному ревью или запуску на сегрегированном субаккаунте.
 
 ## 2. Верифицированные показатели (Blind OOS: Янв 2024 – Ноя 2026)
 
@@ -164,9 +164,9 @@ To protect intellectual property while giving the desk 100% operational safety, 
 ## 5. Об архитекторе и контакты
 
 * **Профильный опыт:** **7+ лет** исследования и конструирования сложных опционных структур (индексные опционы США `SPY/VIX`, профили `T+0`, безарбитражные поверхности волатильности `SVI/SSVI`, греки второго порядка) и **18+ лет** в анализе финансовых рынков и управлении рисками с непрерывным R&D-мониторингом крипто-деривативов под Portfolio Margin.
-* **Инженерный подход:** Quant Architect с фокусом на математику, статистическую устойчивость и риск-инженерию; использую AI-ускоренный пайплайн для создания строгих математических спецификаций и моделей калибровки для интеграции в инфраструктуру деска.
-* **Часовой пояс и связь:** **UTC+10** — естественное покрытие азиатской сессии и ежедневных окон клиринга. Первичный технический DD в текстовом формате; готов к живому разбору архитектуры с CIO и Quant Leads &middot; Прямой запрос DD: @SYurKyr.
-* **Прямой контакт (фаундеры, CIO, рекрутеры):** <a href="https://t.me/SYurKyr"><img src="evidence/tg_cta_badge.svg" alt="Quant Architect | @SYurKyr" height="32" align="absmiddle"></a>
+* **Инженерный подход:** Прикладной Quant Architect с фокусом на математическую строгость и детерминированный пайплайн: от статистической валидации гипотез до строгих спецификаций и моделей калибровки для интеграции в инфраструктуру деска.
+* **Часовой пояс и связь:** **UTC+10** — естественное покрытие азиатской сессии и ежедневных окон клиринга. Первичный технический DD в текстовом формате; готов к живому разбору архитектуры с CIO и Quant Leads.
+* **Прямой запрос DD (фаундеры, CIO, Quant Leads):** <a href="https://t.me/SYurKyr"><img src="evidence/tg_cta_badge.svg" alt="Quant Architect | @SYurKyr" height="32" align="absmiddle"></a>
 
 <div align="center">
 

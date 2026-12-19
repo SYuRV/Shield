@@ -16,7 +16,7 @@
   <text x="32" y="62" font-size="13" font-weight="400" fill="#CBD5E1">Glass-Box Risk Governance wrapping a Sealed Go Execution Core (0 allocs/op) · Unified Cross Portfolio Margin (PM)</text>
   <rect x="974" y="18" width="274" height="50" rx="5" fill="#C59B27" fill-opacity="0.18" stroke="#C59B27" stroke-width="1.2"/>
   <text x="1111" y="39" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.3">STAGE: R&amp;D-VERIFIED MODEL</text>
-  <text x="1111" y="57" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.3">GO SHADOW-BOOK (IN ASSEMBLY)</text>
+  <text x="1111" y="57" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.3">DESK-NATIVE OMS/EMS READY</text>
   <rect x="32" y="124" width="330" height="236" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5" filter="url(#card-sh)"/>
   <rect x="32" y="124" width="330" height="34" rx="5" fill="#16264C"/>
   <text x="197" y="146" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">01 VENUE &amp; CUSTODY MANDATES</text>
@@ -39,9 +39,9 @@
   <line x1="996" y1="264" x2="996" y2="218" stroke="#1E293B" stroke-width="1.3" stroke-dasharray="4,4" marker-end="url(#arw)"/>
   <rect x="906" y="230" width="180" height="20" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="996" y="244" font-size="12" fill="#1E293B" text-anchor="middle">Live Greeks &amp; Kill Status</text>
   <rect x="496" y="264" width="734" height="114" rx="4" fill="#F8FAFC" stroke="#16264C" stroke-width="1.6"/>
-  <text x="863" y="287" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="middle">EXECUTION CORE (GO 0 allocs/op ENGINE — IN ASSEMBLY)</text>
+  <text x="863" y="287" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="middle">EXECUTION CORE (GO 0 allocs/op ENGINE — SEALED RUNTIME)</text>
   <text x="863" y="308" font-size="12" fill="#334155" text-anchor="middle">Dual-Feed WS Median Oracle · Lock-Free LUT Greeks · Positive-Gamma Atomic Amend FSM</text>
-  <text x="863" y="327" font-size="12" fill="#334155" text-anchor="middle">Volatility Regime &amp; Tail Convexity Overlay (-0.29 Spot Correlation) · [IP: SEALED / PRE-NDA]</text>
+  <text x="863" y="327" font-size="12" fill="#334155" text-anchor="middle">Volatility Regime &amp; Tail Convexity Overlay (-0.29 Spot Correlation) · [IP: SEALED / UNDER NDA]</text>
   <text x="863" y="362" font-size="12" font-weight="600" fill="#1E293B" text-anchor="middle">IP Boundary: Strike math sealed; 100% of orders, fills, Greeks &amp; margin visible to desk</text>
   <line x1="730" y1="378" x2="730" y2="424" stroke="#1E293B" stroke-width="1.3" marker-end="url(#arw)"/>
   <rect x="665" y="390" width="130" height="20" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="730" y="404" font-size="12" fill="#1E293B" text-anchor="middle">Bracket Sync</text>
@@ -65,10 +65,10 @@
   <text x="197" y="489" font-size="12.5" fill="#334155" text-anchor="middle">Black Swan: 0 / 200 Max-Loss Hits (16 Gaps)</text>
   <text x="197" y="510" font-size="12.5" fill="#334155" text-anchor="middle">DSR Overfit Confidence: 91.9%–99.1% (N=45)</text>
   <rect x="75" y="536" width="244" height="26" rx="5" fill="#EEF2F6" stroke="#16264C" stroke-width="1.1"/>
-  <text x="197" y="553" font-size="11.5" font-weight="700" fill="#16264C" text-anchor="middle" letter-spacing="0.2">PRE-NDA DUE DILIGENCE PACKAGE</text>
+  <text x="197" y="553" font-size="11.5" font-weight="700" fill="#16264C" text-anchor="middle" letter-spacing="0.2">UNDER-NDA DUE DILIGENCE PACKAGE</text>
   <text x="197" y="588" font-size="12.5" fill="#334155" text-anchor="middle">110w OOS Trade Ledger &amp; 185w DDQ Pack</text>
   <text x="197" y="609" font-size="12.5" fill="#334155" text-anchor="middle">280,801 Real 1s Crisis Tick Replay Logs</text>
-  <text x="197" y="630" font-size="12.5" fill="#334155" text-anchor="middle">100% Async Text-First Technical Q&amp;A</text>
+  <text x="197" y="630" font-size="12.5" fill="#334155" text-anchor="middle">Async-First DD &amp; Live CIO Review</text>
   <line x1="670" y1="546" x2="670" y2="492" stroke="#1E293B" stroke-width="1.3" marker-end="url(#arw)"/>
   <rect x="566" y="508" width="208" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="670" y="523" font-size="12" fill="#1E293B" text-anchor="middle">Weekly Margin &amp; Risk Limits</text>
   <line x1="1040" y1="492" x2="1040" y2="546" stroke="#1E293B" stroke-width="1.3" stroke-dasharray="4,4" marker-end="url(#arw)"/>
@@ -96,7 +96,7 @@
   <line x1="32" y1="718" x2="58" y2="718" stroke="#1E293B" stroke-width="2.6"/><text x="64" y="722" font-size="12" fill="#1E293B">Hot Path (0 allocs/op)</text>
   <line x1="212" y1="718" x2="238" y2="718" stroke="#1E293B" stroke-width="1.3"/><text x="244" y="722" font-size="12" fill="#1E293B">Risk Limits</text>
   <line x1="322" y1="718" x2="348" y2="718" stroke="#1E293B" stroke-width="1.3" stroke-dasharray="4,4"/><text x="354" y="722" font-size="12" fill="#1E293B">Reverse Telemetry</text>
-  <text x="32" y="746" font-size="12" fill="#1E293B">SHIELD v5 | github.com/SYuRV/Shield | OpSec Compliant Pre-NDA Specification</text>
+  <text x="32" y="746" font-size="12" fill="#1E293B">SHIELD v5 | github.com/SYuRV/Shield | OpSec Compliant Under-NDA Specification</text>
   <a xlink:href="https://t.me/SYurKyr" target="_blank">
     <text x="783" y="735" font-size="15.5" font-weight="700" fill="#1E293B" text-anchor="end">Quant Architect<tspan font-weight="400" fill="#64748B">  |  </tspan><tspan fill="#B48618" letter-spacing="0.3">@SYurKyr</tspan><tspan font-weight="400" fill="#64748B">  |</tspan></text>
     <line x1="797" y1="730" x2="831" y2="730" stroke="#16264C" stroke-width="1.8" marker-end="url(#cta-arw)"/>
