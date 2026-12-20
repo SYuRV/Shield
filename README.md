@@ -30,7 +30,7 @@
 **SHIELD v5** is a systematic, delta-neutral option execution and risk-governance framework engineered for liquid crypto derivatives under **Unified Portfolio Margin (PM)**. Unlike continuous short-volatility strategies exposed to severe adverse selection during market dislocations, SHIELD v5 harvests structural volatility term-structure premiums across **weekly option cycles** while maintaining **asymmetric tail convexity** (`-0.17` to `-0.29` correlation to spot). Acting as a self-funding crisis-alpha overlay for MM books across liquid weekly cycles, SHIELD v5 collects steady carry in calm regimes while capturing asymmetric convex payouts during intra-week liquidity cascades (+27% to +35% avg in Black Swan weeks).
 
 * **Built for Institutional Liquidity ($1.0M+ Flagship / $2.5M+ Conservative / $5.0M+ Core):** Execution architecture and sizing rules are calibrated for institutional **RFQ / Block liquidity pools** and cross-margined clearing rails rather than thin retail orderbooks.
-* **Zero Expiration Pin-Risk:** Deterministic pre-settlement unwind protocols eliminate pin-risk.
+* **Controlled Pre-Expiry Unwind (Pin-Risk Mitigation):** Deterministic pre-settlement unwind protocols eliminate expiration pin-risk without forced market dumps into illiquid orderbooks.
 * **Adaptive Regime Calibration:** Parameterized to match the desk's exact risk-return objective—from higher carry capture in range-bound weeks to amplified crisis convexity during systemic drawdowns.
 
 ---
@@ -45,9 +45,29 @@
 
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
-*Pure Out-of-Sample trajectory across **110 tradeable cycles / 151w (Calendar Filter); 151 calendar weeks total; ~73% Active #1, ~47% Active #2, ~99% Active (109/110) #3; unencumbered cash reserves held during low-edge regimes). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
+*Pure Out-of-Sample trajectory across **110 tradeable weekly cycles** (151 calendar weeks total after calendar filter; ~73% Active #1, ~47% Active #2, ~99% Active (109/110) #3; unencumbered cash reserves held during low-edge regimes). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
 
 ![SHIELD v5 Blind OOS Performance](evidence/03_performance_table_en.svg)
+
+<details>
+<summary><b>Click to expand machine-readable summary table (OOS &amp; 5Y DDQ)</b></summary>
+<br>
+
+| Metric | #1 Flagship (Adaptive) | #2 Conservative | #3 High-Capacity (Core) |
+| :--- | :---: | :---: | :---: |
+| **Target Desk Capacity** | $2.5M+ | $1.0M+ | $5.0M+ |
+| **Active Cycles (OOS 151w)** | ~73% (110w) | ~47% | ~99% (109/110w) |
+| **OOS CAGR (2024–2026)** | **+67.5%** | **+52.4%** | **+38.7%** |
+| **OOS MaxDD (Weekly NAV Close)** | **-1.7%** | **-1.0%** | **-1.3%** |
+| **Stress Intraday MaxDD (Aug '24 1s-Tick)** | **-4.2%** | **-4.2%** | **-4.2%** |
+| **Sharpe Ratio (W / M OOS)** | **2.05 / 1.80** | **1.69 / 1.43** | **1.58 / 1.45** |
+| **Weekly Win Rate (OOS)** | **80.5%** | **89.1%** | **83.6%** |
+| **Intraday / Stress CVaR (2%)** | **-6.10%** | **-5.35%** | **-6.12%** |
+| **Tail Ratio** | **11.47** | **9.34** | **12.17** |
+| **Deflated Sharpe Ratio (DSR, N=45)** | **99.1%** | **93.4%** | **91.9%** |
+| **Max-Loss Cap Breaches (OOS)** | **0 / 110** | **0 / 110** | **0 / 110** |
+
+</details>
 
 **Tear Sheets (PDF):** **#1 Flagship Adaptive** ([EN](tearsheets/SHIELD-v5-Tear-Sheet-Flagship-ADAPTIVE-EN-2026-12.pdf) · [RU](tearsheets/SHIELD-v5-Tear-Sheet-Flagship-ADAPTIVE-RU-2026-12.pdf)) &nbsp;|&nbsp; **#2 Conservative** ([EN](tearsheets/SHIELD-v5-Tear-Sheet-Conservative-EN-2026-12.pdf) · [RU](tearsheets/SHIELD-v5-Tear-Sheet-Conservative-RU-2026-12.pdf)) &nbsp;|&nbsp; **#3 High-Capacity Core** ([EN](tearsheets/SHIELD-v5-Tear-Sheet-High-Capacity-CORE-EN-2026-12.pdf) · [RU](tearsheets/SHIELD-v5-Tear-Sheet-High-Capacity-CORE-RU-2026-12.pdf))
 
@@ -115,7 +135,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 **SHIELD v5** — систематический дельта-нейтральный опционный фреймворк для ликвидных крипто-деривативов в режиме **Unified Portfolio Margin (PM)**. В отличие от классической продажи волатильности, уязвимой к резким сменам рыночных фаз, SHIELD v5 монетизирует структурные неэффективности кривой волатильности в **недельных опционных циклах**, сохраняя **положительную асимметричную выпуклость (tail convexity)** и отрицательную корреляцию со спотом (`-0.17 .. -0.29`). Выступая как самоокупаемый кризисный оверлей для MM-портфелей в ликвидных недельных циклах, SHIELD v5 собирает спокойный carry в штатном режиме и приносит асимметричный выпуклый доход на внутринедельных каскадах ликвидаций (+27%..+35% в среднем в шоковые недели).
 
 * **Институциональная ёмкость ($1.0M+ Flagship / $2.5M+ Conservative / $5.0M+ Core):** Архитектура исполнения и сайзинг спроектированы под работу с **институциональными RFQ / Block-пулами ликвидности** и единым кросс-маржинальным клирингом, а не под розничные стаканы малого объёма.
-* **Нулевой Pin-Risk на экспирации:** Жёсткий протокол закрытия и разгрузки позиций полностью исключает pin-risk.
+* **Контролируемый выход перед экспирацией (митигация Pin-Risk):** Детерминированный протокол разгрузки позиций до расчёта полностью исключает pin-risk без панического закрытия в пустой стакан.
 * **Адаптивная настройка под задачи фонда:** Система гибко параметризуется под целевой профиль риска и доходности деска — от более активного сбора премии в спокойных недельных циклах до усиленной защиты от системных рыночных шоков.
 
 ---
@@ -130,9 +150,29 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 ## 2. Верифицированные показатели (Blind OOS: Янв 2024 – Ноя 2026)
 
-*Чистая Out-of-Sample траектория по **110 активным недельным циклам** (151 календарная неделя; ~73% активных циклов #1, ~47% #2, ~99% (109/110) #3; свободный кэш-резерв в фазах низкого матожидания). Учтены комиссии VIP-0 и реальное проскальзывание. База расчёта: $1.0M NAV.*
+*Чистая Out-of-Sample траектория по **110 пригодным для торговли недельным циклам** (151 календарная неделя до календарного фильтра; ~73% активных циклов #1, ~47% #2, ~99% (109/110) #3; свободный кэш-резерв в фазах низкого матожидания). Учтены комиссии VIP-0 и реальное проскальзывание. База расчёта: $1.0M NAV.*
 
 ![SHIELD v5 Верифицированные показатели Blind OOS](evidence/03_performance_table_ru.svg)
+
+<details>
+<summary><b>Развернуть сводную таблицу в текстовом формате (OOS и 5Y DDQ)</b></summary>
+<br>
+
+| Метрика | #1 Флагманский (Adaptive) | #2 Консервативный | #3 Высокой ёмкости (Core) |
+| :--- | :---: | :---: | :---: |
+| **Целевая ёмкость деска** | $2.5M+ | $1.0M+ | $5.0M+ |
+| **Активные циклы (OOS 151 нед.)** | ~73% (110 нед.) | ~47% | ~99% (109/110 нед.) |
+| **OOS CAGR (2024–2026)** | **+67.5%** | **+52.4%** | **+38.7%** |
+| **OOS MaxDD (Weekly NAV Close)** | **-1.7%** | **-1.0%** | **-1.3%** |
+| **Стресс Intraday MaxDD (1с-тики Авг '24)** | **-4.2%** | **-4.2%** | **-4.2%** |
+| **Sharpe Ratio (Нед / Мес OOS)** | **2.05 / 1.80** | **1.69 / 1.43** | **1.58 / 1.45** |
+| **Прибыльные недели (Win Rate)** | **80.5%** | **89.1%** | **83.6%** |
+| **Внутридневной / стресс CVaR (2%)** | **-6.10%** | **-5.35%** | **-6.12%** |
+| **Tail Ratio** | **11.47** | **9.34** | **12.17** |
+| **Deflated Sharpe Ratio (DSR, N=45)** | **99.1%** | **93.4%** | **91.9%** |
+| **Пробои Max-Loss Cap (OOS)** | **0 / 110** | **0 / 110** | **0 / 110** |
+
+</details>
 
 **Tear Sheets (PDF):** **#1 Флагманский (Adaptive)** ([EN](tearsheets/SHIELD-v5-Tear-Sheet-Flagship-ADAPTIVE-EN-2026-12.pdf) · [RU](tearsheets/SHIELD-v5-Tear-Sheet-Flagship-ADAPTIVE-RU-2026-12.pdf)) &nbsp;|&nbsp; **#2 Консервативный** ([EN](tearsheets/SHIELD-v5-Tear-Sheet-Conservative-EN-2026-12.pdf) · [RU](tearsheets/SHIELD-v5-Tear-Sheet-Conservative-RU-2026-12.pdf)) &nbsp;|&nbsp; **#3 Высокой ёмкости (Core)** ([EN](tearsheets/SHIELD-v5-Tear-Sheet-High-Capacity-CORE-EN-2026-12.pdf) · [RU](tearsheets/SHIELD-v5-Tear-Sheet-High-Capacity-CORE-RU-2026-12.pdf))
 
@@ -147,7 +187,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 * **Внутридневной / стресс-CVaR(2%) и Tail Ratio:** CVaR(2%) **-6.10%** (#1), **-5.35%** (#2), **-6.12%** (#3) | Tail Ratio **11.47** (#1), **9.34** (#2), **12.17** (#3).
 * **Тест на деградацию исполнения:** При **2.5x проскальзывании + 30-минутном лаге исполнения** Флагманский #1 сохраняет **+61.1% CAGR / -2.4% Weekly MaxDD** (OOS) и **Sharpe 2.33 / -5.2% Weekly MaxDD / 0/185 breaches** (185-недельный пул).
 * **Стресс-тест Black Swan (200 недель):** Система выдержала **16 мгновенных ценовых гэпов спота на ±26%..40%** с просадкой **-0.2% .. -1.9% Weekly MaxDD** и **0 / 200 Max-Loss Cap Hits**.
-* **Калибровка на кризисной тиковой микроструктуре:** Проверка на **280,801 реальном 1-секундном тике** каскада ликвидаций 5–8 августа 2024 года: пиковая внутринедельная MtM-просадка составила **-4.2%**, при этом двухуровневый контроль маржи удержал конструкцию без ликвидаций до экспирации.
+* **Калибровка на кризисной тиковой микроструктуре:** Проверка на **280,801 реальном 1-секундном тике** каскада ликвидаций 5–8 августа 2024 года: пиковая внутринедельная MtM-просадка составила **-4.2%** на взрыве IV и расширении спредов, при этом двухуровневый контроль маржи удержал конструкцию без принудительных ликвидаций до закрытия недели.
 
 ---
 
