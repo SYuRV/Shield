@@ -41,7 +41,7 @@
 
 - **Core Value Proposition:** I bring validated alpha, derivative risk architecture, and an active R&D roadmap; the desk provides execution pipes, OMS, and compliance wrappers so I can focus 100% on research and scaling.
 - **Regime-Selective Architecture:** Early prototypes (`v4.99`) explored high-frequency gamma scalping, which proved suboptimal on real crypto microstructure due to wide spreads and adverse selection. **SHIELD v5** shifts to regime-selective weekly cycles, enforcing strict capital preservation filters during low-edge markets while deploying asymmetric convexity with proactive margin-buffer governance during volatility expansions.
-- **Engagement Readiness:** Industrially validated framework ready for immediate desk integration, live architecture review, isolated sub-account deployment, or a live capital-capped pilot under desk risk oversight.
+- **Engagement Readiness:** R&D-verified framework (pre-live shadow deployment) engineered for direct OMS/EMS integration, live architecture review, isolated sub-account deployment, or a capital-capped pilot under desk risk oversight.
 
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
@@ -146,7 +146,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 - **Коммерческий тезис:** Я приношу валидированную альфу, риск-архитектуру деривативов и дальнейший R&D-план; фонд или проп-деск предоставляет торговую инфраструктуру, OMS и риск-обвязку, позволяя мне полностью сфокусироваться на исследованиях и масштабировании стратегии.
 - **Селективная архитектура вместо HFT:** Ранние прототипы (`v4.99`) тестировали высокочастотный скальпинг гаммы, оказавшийся неэффективным на реальной микроструктуре из-за широких спредов и неблагоприятного отбора. **SHIELD v5** переходит к режимной селективности в недельных циклах: отсекает фазы с низким матожиданием и развёртывает структуры с асимметричной выпуклостью и упреждающим контролем маржинального буфера при скачках волатильности.
-- **Готовность к запуску:** Индустриально валидированный фреймворк, полностью готовый к живому архитектурному ревью с деском, развёртыванию на сегрегированном субаккаунте или запуску live-пилота с лимитом капитала под контролем риск-менеджмента фонда.
+- **Статус и готовность к пилоту:** Исследовательски валидированный фреймворк (R&D-verified, pre-live shadow deployment) под прямую интеграцию в OMS/EMS деска, живой архитектурный ревью, развёртывание на сегрегированном субаккаунте или пилот с лимитом капитала под контролем риск-менеджмента фонда.
 
 ## 2. Верифицированные показатели (Blind OOS: Янв 2024 – Ноя 2026)
 
