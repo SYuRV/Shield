@@ -78,7 +78,7 @@
 ## 3. Institutional 5Y DDQ & Stress Audit (2022–2026)
 
 * **5-Year Constant Pool Audit (185 Active Cycles / 256w Calendar Pool, Flagship #1):** Sharpe **2.44** | Weekly MaxDD **-4.8%** | Weekly Win Rate **80.5%** | Max Loss Streak **3w** | **0 / 185 Max-Loss Cap Breaches**.
-* **Deflated Sharpe Ratio (DSR):** **91.9%–99.1% confidence across N=45** final grid configurations (`99.1% Flagship, `93.4%` Conservative, `91.9%` High-Capacity Core; MinTRL passed).
+* **Deflated Sharpe Ratio (DSR):** **91.9%–99.1% confidence across N=45** final grid configurations (`99.1% Flagship, `93.4%` Conservative, `91.9% High-Capacity Core; MinTRL passed).
 * **Intraday / Stress CVaR(2%) & Tail Ratio:** CVaR(2%) **-6.10%** (#1), **-5.35%** (#2), **-6.12%** (#3) | Tail Ratio **11.47** (#1), **9.34** (#2), **12.17** (#3).
 * **Execution Degradation Stress:** Under **2.5x slippage + 30-minute execution lag**, Flagship #1 retains **+61.1% CAGR / -2.4% Weekly MaxDD** (OOS) and **Sharpe 2.33 / -5.2% Weekly MaxDD / 0/185 breaches** (185w pool).
 * **Black Swan Gap Resilience (200 Weeks):** Survived **16 instantaneous spot gaps of ±26% to ±40%** with **-0.2% to -1.9% Weekly MaxDD** and **0 / 200 Max-Loss Cap Hits**.
@@ -183,7 +183,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 ## 3. Институциональный 5-летний DDQ и стресс-аудит (2022–2026)
 
 * **5-летний аудит на постоянном пуле (185 активных циклов / 256 календарных недель, Флагманский #1):** Sharpe **2.44** | Weekly MaxDD **-4.8%** | Weekly Win Rate **80.5%** | Макс. серия убытков **3 нед.** | **0 / 185 Max-Loss Cap Breaches**.
-* **Deflated Sharpe Ratio (DSR):** Доверительная вероятность **91.9%–99.1% across N=45** конфигураций финальной сетки гиперпараметров (`99.1% Флагманский, `93.4%` Консервативный, `91.9%` Высокой ёмкости; тест MinTRL пройден).
+* **Deflated Sharpe Ratio (DSR):** Доверительная вероятность **91.9%–99.1% across N=45** конфигураций финальной сетки гиперпараметров (`99.1% Флагманский, `93.4%` Консервативный, `91.9% Высокой ёмкости; тест MinTRL пройден).
 * **Внутридневной / стресс-CVaR(2%) и Tail Ratio:** CVaR(2%) **-6.10%** (#1), **-5.35%** (#2), **-6.12%** (#3) | Tail Ratio **11.47** (#1), **9.34** (#2), **12.17** (#3).
 * **Тест на деградацию исполнения:** При **2.5x проскальзывании + 30-минутном лаге исполнения** Флагманский #1 сохраняет **+61.1% CAGR / -2.4% Weekly MaxDD** (OOS) и **Sharpe 2.33 / -5.2% Weekly MaxDD / 0/185 breaches** (185-недельный пул).
 * **Стресс-тест Black Swan (200 недель):** Система выдержала **16 мгновенных ценовых гэпов спота на ±26%..40%** с просадкой **-0.2% .. -1.9% Weekly MaxDD** и **0 / 200 Max-Loss Cap Hits**.
