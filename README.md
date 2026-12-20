@@ -55,7 +55,7 @@
 
 | Metric | #1 Flagship (Adaptive) | #2 Conservative | #3 High-Capacity (Core) |
 | :--- | :---: | :---: | :---: |
-| **Target Desk Capacity** | $2.5M+ | $1.0M+ | $5.0M+ |
+| **Target Desk Capacity** | $1.0M+ | $2.5M+ | $5.0M+ |
 | **Active Cycles (OOS 151w)** | ~73% (110w) | ~47% | ~99% (109/110w) |
 | **OOS CAGR (2024–2026)** | **+67.5%** | **+52.4%** | **+38.7%** |
 | **OOS MaxDD (Weekly NAV Close)** | **-1.7%** | **-1.0%** | **-1.3%** |
@@ -160,7 +160,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 | Метрика | #1 Флагманский (Adaptive) | #2 Консервативный | #3 Высокой ёмкости (Core) |
 | :--- | :---: | :---: | :---: |
-| **Целевая ёмкость деска** | $2.5M+ | $1.0M+ | $5.0M+ |
+| **Целевая ёмкость деска** | $1.0M+ | $2.5M+ | $5.0M+ |
 | **Активные циклы (OOS 151 нед.)** | ~73% (110 нед.) | ~47% | ~99% (109/110 нед.) |
 | **OOS CAGR (2024–2026)** | **+67.5%** | **+52.4%** | **+38.7%** |
 | **OOS MaxDD (Weekly NAV Close)** | **-1.7%** | **-1.0%** | **-1.3%** |
