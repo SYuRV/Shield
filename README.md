@@ -41,11 +41,11 @@
 
 - **Core Value Proposition:** I bring validated alpha, derivative risk architecture, and an active R&D roadmap; the desk provides execution pipes, OMS, and compliance wrappers so I can focus 100% on research and scaling.
 - **Regime-Selective Architecture:** Early prototypes (`v4.99`) explored high-frequency gamma scalping, which proved suboptimal on real crypto microstructure due to wide spreads and adverse selection. **SHIELD v5** shifts to regime-selective weekly cycles, enforcing strict capital preservation filters during low-edge markets while deploying asymmetric convexity with proactive margin-buffer governance during volatility expansions.
-- **Engagement Readiness:** R&D-verified framework (pre-live shadow deployment) engineered for direct OMS/EMS integration, live architecture review, isolated sub-account deployment, or a capital-capped pilot under desk risk oversight.
+- **Engagement Readiness:** R&D-verified framework (pre-live shadow deployment) engineered for direct OMS/EMS integration, live architecture review, a fast-track R&D sprint, or a live architecture review under desk risk oversight.
 
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
-*Pure Out-of-Sample trajectory across **110 tradeable weekly cycles** (151 calendar weeks total after calendar filter; ~73% Active #1, ~47% Active #2, ~99% Active (109/110) #3; unencumbered cash reserves held during low-edge regimes). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
+*Pure Out-of-Sample trajectory across **110 tradeable weekly cycles** (151 calendar weeks total after regime & liquidity filter; ~73% Active #1, ~47% Active #2, ~99% Active (109/110) #3; unencumbered cash reserves held during low-edge regimes). VIP-0 fees and realistic liquidity slippage modeled. Base NAV: $1.0M.*
 
 ![SHIELD v5 Blind OOS Performance](evidence/03_performance_table_en.svg)
 
@@ -90,7 +90,7 @@
 
 To protect intellectual property while giving the desk 100% operational safety, **SHIELD v5** integrates seamlessly with desk engineering teams while isolating core IP:
 
-1. **Desk-Native OMS/EMS Integration:** Volatility regime diagnostics, surface calibration, and weekly sizing specifications are deployed directly inside the desk's existing OMS/EMS stack by internal engineers—featuring two-tier margin &amp; state governance (Stage 1: dynamic order amend on caution trigger; Stage 2: proactive shadow-delta neutralization + far-OTM tail-wing PM margin relief), adaptive basis routing across perpetual &amp; dated futures, zero pin-risk, and **Exchange-Native Fail-Safes** (server-side OCO protective brackets on the delta-hedge leg).
+1. **Desk-Native OMS/EMS Integration:** Volatility regime diagnostics, surface calibration, and weekly sizing specifications are deployed directly inside the desk's existing OMS/EMS stack by internal engineers—featuring two-tier margin &amp; state governance (Stage 1: dynamic order amend on caution trigger; Stage 2: proactive shadow-delta neutralization and hard risk-shedding at the critical limit), adaptive basis routing across perpetual &amp; dated futures, zero pin-risk, and **Exchange-Native Fail-Safes** (server-side OCO protective brackets on the delta-hedge leg).
 2. **IP Protection &amp; Due Diligence (Under NDA):** Core alpha IP remains protected under NDA; full 5-Year DDQ (5-factor attribution, proactive delta-neutralization &amp; 3w max-loss audit), mathematical specification, and tick logs are provided upon term-sheet execution.
 3. **Role &amp; R&amp;D Roadmap:** In-House Quant Researcher / Alpha Pod Lead (Retainer + PnL Split) focused on core alpha R&amp;D and scaling across BTC, ETH, SOL, and cross-venue surfaces.
 
@@ -113,7 +113,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 <a name="russian"></a>
 
-# SHIELD v5 — Систематический опционный фреймворк управления волатильностью и выпуклостью
+# SHIELD v5 — Систематическая опционная модель управления волатильностью и выпуклостью
 
 ### **Аксиома сохранности капитала:** Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.
 
@@ -146,11 +146,11 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 - **Коммерческий тезис:** Я приношу валидированную альфу, риск-архитектуру деривативов и дальнейший R&D-план; фонд или проп-деск предоставляет торговую инфраструктуру, OMS и риск-обвязку, позволяя мне полностью сфокусироваться на исследованиях и масштабировании стратегии.
 - **Селективная архитектура вместо HFT:** Ранние прототипы (`v4.99`) тестировали высокочастотный скальпинг гаммы, оказавшийся неэффективным на реальной микроструктуре из-за широких спредов и неблагоприятного отбора. **SHIELD v5** переходит к режимной селективности в недельных циклах: отсекает фазы с низким матожиданием и развёртывает структуры с асимметричной выпуклостью и упреждающим контролем маржинального буфера при скачках волатильности.
-- **Статус и готовность к пилоту:** Исследовательски валидированный фреймворк (R&D-verified, pre-live shadow deployment) под прямую интеграцию в OMS/EMS деска, живой архитектурный ревью, развёртывание на сегрегированном субаккаунте или пилот с лимитом капитала под контролем риск-менеджмента фонда.
+- **Статус и готовность к пилоту:** Исследовательски валидированный фреймворк (R&D-verified, pre-live shadow deployment) под прямую интеграцию в OMS/EMS деска, живой архитектурный ревью, оплачиваемый R&D-спринт под контролем риск-менеджмента фонда.
 
 ## 2. Верифицированные показатели (Blind OOS: Янв 2024 – Ноя 2026)
 
-*Чистая Out-of-Sample траектория по **110 пригодным для торговли недельным циклам** (151 календарная неделя до календарного фильтра; ~73% активных циклов #1, ~47% #2, ~99% (109/110) #3; свободный кэш-резерв в фазах низкого матожидания). Учтены комиссии VIP-0 и реальное проскальзывание. База расчёта: $1.0M NAV.*
+*Чистая Out-of-Sample траектория по **110 пригодным для торговли недельным циклам** (151 календарная неделя после фильтра ликвидности и режимов; ~73% активных циклов #1, ~47% #2, ~99% (109/110) #3; свободный кэш-резерв в фазах низкого матожидания). Учтены комиссии VIP-0 и реальное проскальзывание. База расчёта: $1.0M NAV.*
 
 ![SHIELD v5 Верифицированные показатели Blind OOS](evidence/03_performance_table_ru.svg)
 
@@ -195,7 +195,7 @@ To protect intellectual property while giving the desk 100% operational safety, 
 
 Архитектура **SHIELD v5** спроектирована для бесшовного внедрения силами инженеров деска при полной защите IP:
 
-1. **Нативная интеграция в OMS/EMS деска:** Спецификации диагностики режимов, калибровки поверхности и сайзинга недельного цикла развёртываются в контуре OMS/EMS деска его инженерами — с двухуровневым контролем маржи (Ступень 1: корректировка ордеров на пороге настороженности; Ступень 2: упреждающая нейтрализация дельты + разгрузка PM через дальние OTM-края), адаптивным роутингом базиса между перпетуалами и срочными фьючерсами, нулевым pin-risk и биржевыми OCO-брекетами на ноге хеджа.
+1. **Нативная интеграция в OMS/EMS деска:** Спецификации диагностики режимов, калибровки поверхности и сайзинга недельного цикла развёртываются в контуре OMS/EMS деска его инженерами — с двухуровневым контролем маржи (Ступень 1: корректировка ордеров на пороге настороженности; Ступень 2: упреждающая нейтрализация дельты и жёсткая отсечка риска на критическом уровне), адаптивным роутингом базиса между перпетуалами и срочными фьючерсами, нулевым pin-risk и биржевыми OCO-брекетами на ноге хеджа.
 2. **Защита IP и Due Diligence (по NDA):** Ядро альфы защищено NDA; полный 5-летний DDQ (5-факторная атрибуция, аудит упреждающей дельта-нейтрализации и 3w max-loss), мат. спецификация и тиковые логи передаются после подписания term-sheet.
 3. **Формат работы и R&amp;D-план:** In-House Quant Researcher / Alpha Pod Lead (ретейнер + доля от PnL) с фокусом на R&amp;D ядра и масштабировании на BTC, ETH, SOL и кросс-биржевые поверхности.
 
