@@ -41,7 +41,7 @@
 
 - **Core Value Proposition:** I bring validated alpha, derivative risk architecture, and an active R&D roadmap; the desk provides execution pipes, OMS, and compliance wrappers so I can focus 100% on research and scaling.
 - **Regime-Selective Architecture:** Early prototypes (`v4.99`) explored high-frequency gamma scalping, which proved suboptimal on real crypto microstructure due to wide spreads and adverse selection. **SHIELD v5** shifts to regime-selective weekly cycles, enforcing strict capital preservation filters during low-edge markets while deploying asymmetric convexity with proactive margin-buffer governance during volatility expansions.
-- **Engagement Readiness:** R&D-verified framework (pre-live shadow deployment) engineered for direct OMS/EMS integration, live architecture review, a fast-track R&D sprint, or a live architecture review under desk risk oversight.
+- **Engagement Readiness:** R&D-verified framework (pre-live shadow deployment) engineered for direct OMS/EMS integration, a fast-track R&D sprint, or a live architecture review under desk risk oversight.
 
 ## 2. Validated Performance (Blind OOS: Jan 2024 – Nov 2026)
 
